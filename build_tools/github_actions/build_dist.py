@@ -146,6 +146,8 @@ def build_main_dist():
             f"-DIREE_BUILD_COMPILER=ON",
             f"-DIREE_BUILD_PYTHON_BINDINGS=OFF",
             f"-DIREE_BUILD_SAMPLES=OFF",
+            f"-DIREE_TARGET_BACKEND_ROCM=ON",
+            f"-DIREE_HAL_DRIVER_HIP=ON",
             # cpuinfo is set to be removed and is problematic from an
             # installed/bundled library perspective.
             f"-DIREE_ENABLE_CPUINFO=OFF",
